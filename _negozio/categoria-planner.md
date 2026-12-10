@@ -1,4 +1,4 @@
-﻿---
+---
 layout: negozio-categoria
 title: "Planner e agende stampabili"
 cid: planner
