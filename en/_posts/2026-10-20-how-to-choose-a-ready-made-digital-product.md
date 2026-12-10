@@ -2,7 +2,9 @@
 layout: single
 title: "How to choose a ready-made digital product to adapt"
 date: 2026-10-20 09:00:00 +0200
-categories: [guide]
+permalink: /en/blog/guides/how-to-choose-a-ready-made-digital-product/
+categories:
+  - Guides
 excerpt: "Templates, Excel sheets, prompts and workflows: what to check before choosing a ready-made digital product and how to adapt it to your work."
 lang: en
 locale: en

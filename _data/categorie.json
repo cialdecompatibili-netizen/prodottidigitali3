@@ -1,6 +1,4 @@
 [
-  {
-    "nome": "blog",
-    "descrizione": "Novita', approfondimenti e dietro le quinte"
-  }
+  {"nome": "blog", "descrizione": "Novit\u00e0, approfondimenti e dietro le quinte"},
+  {"nome": "Guide", "descrizione": "Istruzioni passo passo, spiegate semplici."}
 ]

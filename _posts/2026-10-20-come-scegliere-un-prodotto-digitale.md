@@ -2,7 +2,9 @@
 layout: single
 title: "Come scegliere un prodotto digitale pronto da adattare"
 date: 2026-10-20 09:00:00 +0200
-categories: [guide]
+permalink: /blog/guide/come-scegliere-un-prodotto-digitale/
+categories:
+  - Guide
 excerpt: "Template, fogli Excel, prompt e workflow: cosa controllare prima di scegliere un prodotto digitale pronto e come adattarlo al tuo lavoro."
 ref: come-scegliere-un-prodotto-digitale
 author_profile: false
