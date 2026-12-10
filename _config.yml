@@ -42,7 +42,9 @@ search: true
 
 # SEO globale
 author:
-  name: ""
+  name: "Prodotti Digitali"
+  avatar: "/assets/images/favicon-192.png"
+  bio: "Planner, schemi uncinetto, fogli di calcolo e modelli da scaricare: prodotti digitali pronti da stampare o usare subito."
 
 social:
   links: []
@@ -132,7 +134,7 @@ defaults:
       type: posts
     values:
       layout: single
-      author_profile: false
+      author_profile: true
       read_time: true
       comments: true
       share: true
