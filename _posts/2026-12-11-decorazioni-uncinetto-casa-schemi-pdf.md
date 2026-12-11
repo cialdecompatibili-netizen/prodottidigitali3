@@ -7,6 +7,8 @@ permalink: /blog/guide/decorazioni-uncinetto-casa-schemi-pdf/
 excerpt: "Ghirlande, sottobicchieri e piccoli oggetti all'uncinetto per decorare la casa: idee, materiali e schemi PDF da cui partire."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/decorazioni-uncinetto-casa.webp
 ---
 
 Con l'uncinetto si fanno decorazioni che nessun negozio vende uguali: bastano pochi gomitoli e un pomeriggio. Ecco tre idee da cui partire.

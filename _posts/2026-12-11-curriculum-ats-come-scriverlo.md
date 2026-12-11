@@ -7,6 +7,8 @@ permalink: /blog/guide/curriculum-ats-come-scriverlo/
 excerpt: "Cosa sono i sistemi ATS, perché il layout del curriculum conta e come preparare un CV pulito, modificabile in Word o Google Docs."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/curriculum-ats-scrivere.webp
 ---
 
 Molte aziende usano un software di selezione, detto ATS, che legge i curriculum prima di una persona. Un layout semplice aiuta il programma a leggere correttamente il tuo.

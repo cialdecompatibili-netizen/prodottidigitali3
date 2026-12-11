@@ -7,6 +7,8 @@ permalink: /blog/guide/planner-2027-stampabile-quale-scegliere/
 excerpt: "Planner annuale, calendario mensile, agenda, bullet journal o tracker: come scegliere il planner 2027 in PDF più adatto a come ti organizzi."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/planner-2027-scegliere.webp
 ---
 
 Un planner stampabile si scarica una volta e si stampa quando serve. La domanda è quale formato si adatta a te: ecco come decidere.

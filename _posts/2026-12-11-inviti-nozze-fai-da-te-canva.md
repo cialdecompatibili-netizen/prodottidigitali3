@@ -7,6 +7,8 @@ permalink: /blog/guide/inviti-nozze-fai-da-te-canva/
 excerpt: "Cosa scrivere sull'invito di nozze, come personalizzare un set su Canva e come stamparlo o inviarlo online."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/inviti-nozze-canva.webp
 ---
 
 Preparare da soli gli inviti di nozze permette di scegliere ogni dettaglio e di cambiare idea fino all'ultimo. Con un modello modificabile il lavoro è più semplice di quanto sembri.

@@ -7,6 +7,8 @@ permalink: /blog/guide/fattoria-miniatura-uncinetto/
 excerpt: "Uno schema uncinetto per creare una fattoria in miniatura: animali, stalla e accessori in formato amigurumi."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/fattoria-miniatura.webp
 ---
 
 I set a tema, come una fattoria in miniatura, sono tra i progetti più amati di chi fa uncinetto: più pezzi piccoli da assemblare in una scena, perfetti da regalare o da tenere come decorazione.

@@ -7,6 +7,8 @@ permalink: /blog/guide/giochi-peluche-uncinetto-schemi-bambini/
 excerpt: "Orsacchiotti, giochi di memoria e animali della fattoria all'uncinetto: idee, consigli di sicurezza e schemi PDF."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/giochi-peluche-uncinetto.webp
 ---
 
 Un peluche fatto a mano è un regalo che nessuno ha uguale. Ecco tre schemi molto diversi tra loro, con qualche attenzione in più quando il gioco è per un bambino.

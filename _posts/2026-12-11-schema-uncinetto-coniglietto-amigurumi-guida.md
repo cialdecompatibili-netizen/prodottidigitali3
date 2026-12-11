@@ -7,6 +7,8 @@ permalink: /blog/guide/coniglietto-amigurumi-uncinetto/
 excerpt: "Come scegliere e seguire uno schema per il coniglietto amigurumi: filato, punti, imbottitura e rifiniture per un risultato pulito."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/coniglietto-amigurumi.webp
 ---
 
 Il coniglietto amigurumi è uno dei progetti più richiesti dell'uncinetto: compatto, veloce da realizzare e perfetto come regalo o decorazione. Ecco cosa serve per farlo venire bene.

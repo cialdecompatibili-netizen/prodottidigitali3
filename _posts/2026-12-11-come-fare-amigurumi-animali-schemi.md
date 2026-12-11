@@ -7,6 +7,8 @@ permalink: /blog/guide/come-fare-amigurumi-animali-schemi/
 excerpt: "Cos'è un amigurumi, cosa serve per realizzarlo e quali schemi di animali scegliere in base a quante cuciture vuoi fare."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/amigurumi-animali-schemi.webp
 ---
 
 L'amigurumi è un pupazzo lavorato all'uncinetto, di solito in tondo e imbottito. Gli animali sono i soggetti più amati: ecco come sceglierne uno e da dove partire.

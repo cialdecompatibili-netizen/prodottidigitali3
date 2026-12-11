@@ -7,6 +7,8 @@ permalink: /blog/guide/budget-mensile-planner-stampabile-o-google-sheets/
 excerpt: "Come tenere il budget mensile con un planner da stampare o con un foglio di calcolo: differenze, pro e contro e da dove cominciare."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/budget-planner-sheets.webp
 ---
 
 Tenere il budget è più facile se lo strumento è comodo da usare ogni giorno. Il formato giusto dipende da come preferisci lavorare.

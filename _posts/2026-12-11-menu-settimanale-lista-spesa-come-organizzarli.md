@@ -7,6 +7,8 @@ permalink: /blog/guide/menu-settimanale-lista-spesa-come-organizzarli/
 excerpt: "Come pianificare i pasti della settimana, ridurre gli sprechi e preparare la lista della spesa con un foglio di calcolo."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/menu-settimanale-lista-spesa.webp
 ---
 
 Decidere ogni sera cosa cucinare costa tempo e spesso porta a comprare di più. Un menu settimanale risolve il problema in dieci minuti.

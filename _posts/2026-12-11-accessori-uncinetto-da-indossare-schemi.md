@@ -7,6 +7,8 @@ permalink: /blog/guide/accessori-uncinetto-da-indossare-schemi/
 excerpt: "Sciarpe, cappellini e borse all'uncinetto: quali accessori realizzare, che filato usare e quali schemi PDF scaricare."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/accessori-uncinetto.webp
 ---
 
 Gli accessori sono i progetti più belli da regalare: si usano ogni giorno e si fanno con pochi materiali. Ecco tre schemi diversi per stile e difficoltà.

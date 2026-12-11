@@ -9,6 +9,8 @@ excerpt: "Template, fogli Excel, prompt e workflow: cosa controllare prima di sc
 ref: come-scegliere-un-prodotto-digitale
 author_profile: false
 share: false
+header:
+  teaser: /assets/images/posts/prodotto-digitale-scelta.webp
 ---
 
 Un prodotto digitale pronto fa risparmiare tempo solo se si adatta a quello che devi fare. Ecco in breve come scegliere.

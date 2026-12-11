@@ -7,6 +7,8 @@ permalink: /blog/guide/cappellino-neonato-uncinetto/
 excerpt: "Come scegliere filato e taglia per un cappellino neonato all'uncinetto, e dove trovare uno schema pronto per iniziare."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/cappellino-neonato.webp
 ---
 
 Il cappellino per neonato è uno dei primi regali fatti a mano che si pensa di realizzare: piccolo, veloce e sempre gradito. Ecco come partire con il piede giusto.

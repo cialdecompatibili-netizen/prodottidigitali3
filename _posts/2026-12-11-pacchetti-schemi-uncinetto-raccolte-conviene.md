@@ -7,6 +7,8 @@ permalink: /blog/guide/pacchetti-schemi-uncinetto-raccolte-conviene/
 excerpt: "Cosa sono i pacchetti di schemi uncinetto, quando ha senso scegliere una raccolta invece di uno schema singolo e quali trovi."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/pacchetti-schemi-uncinetto.webp
 ---
 
 Un pacchetto riunisce più schemi sullo stesso tema in un unico download. Non è sempre la scelta giusta: ecco come capire quando lo è.

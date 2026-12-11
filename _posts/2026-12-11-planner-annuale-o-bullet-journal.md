@@ -7,6 +7,8 @@ permalink: /blog/guide/planner-annuale-o-bullet-journal/
 excerpt: "Differenze pratiche tra un planner annuale stampabile e un bullet journal: quale si adatta meglio alle tue abitudini di organizzazione."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/planner-bullet-journal.webp
 ---
 
 Non tutti i planner funzionano allo stesso modo per tutti: la scelta tra un planner annuale strutturato e un bullet journal più libero dipende da come organizzi davvero le tue giornate.

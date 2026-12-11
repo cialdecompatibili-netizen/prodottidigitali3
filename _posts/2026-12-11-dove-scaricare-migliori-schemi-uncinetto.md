@@ -7,6 +7,8 @@ permalink: /blog/guide/dove-scaricare-migliori-schemi-uncinetto/
 excerpt: "Dove trovare schemi uncinetto in PDF da scaricare, come riconoscere uno schema fatto bene e da quale tipo di progetto partire."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/dove-scaricare-schemi-uncinetto.webp
 ---
 
 Cerchi uno schema all'uncinetto da scaricare e ti perdi tra mille risultati? Ecco dove guardare, come capire se uno schema è fatto bene e quali progetti scegliere in base al tuo livello.

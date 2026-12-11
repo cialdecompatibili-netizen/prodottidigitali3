@@ -7,6 +7,8 @@ permalink: /blog/guide/ghirlanda-fiori-uncinetto/
 excerpt: "Idee e consigli pratici per realizzare una ghirlanda di fiori all'uncinetto da appendere in casa, con schema pronto."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/ghirlanda-fiori.webp
 ---
 
 Una ghirlanda di fiori all'uncinetto è un progetto decorativo che unisce più motivi piccoli (i fiori) assemblati su una base: perfetta per chi vuole un risultato d'effetto senza un unico lavoro lungo e impegnativo.

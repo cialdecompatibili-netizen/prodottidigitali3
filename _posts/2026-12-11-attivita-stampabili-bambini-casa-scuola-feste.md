@@ -7,6 +7,8 @@ permalink: /blog/guide/attivita-stampabili-bambini-casa-scuola-feste/
 excerpt: "Quaderni, schede didattiche, bingo di Natale ed escape room da stampare: quali attività scegliere per età e occasione."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/attivita-bambini-stampabili.webp
 ---
 
 Le attività stampabili sono comode: le scarichi, le stampi e i bambini hanno qualcosa da fare in pochi minuti. Ecco come scegliere in base all'età e all'occasione.

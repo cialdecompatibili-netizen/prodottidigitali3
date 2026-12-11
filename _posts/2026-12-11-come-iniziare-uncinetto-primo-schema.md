@@ -7,6 +7,8 @@ permalink: /blog/guide/come-iniziare-uncinetto-primo-schema/
 excerpt: "Primi passi all'uncinetto: quali punti imparare, quale progetto scegliere per cominciare e come leggere il tuo primo schema PDF."
 categories:
   - Guide
+header:
+  teaser: /assets/images/posts/uncinetto-primo-schema.webp
 ---
 
 Hai in mano l'uncinetto per la prima volta e non sai da dove cominciare? La regola è semplice: impara pochi punti, scegli un progetto piccolo e portalo a termine.
