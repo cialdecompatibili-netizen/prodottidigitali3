@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-prod-agenda-2027-minimal-journal
+tr_hash: 45h
 ---

@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-prod-planner-annuale-2027-stampabile
+tr_hash: 45h
 ---

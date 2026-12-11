@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-prod-schema-uncinetto-serpente-senza-cuciture-facile-per-principianti-in-pd
+tr_hash: 45h
 ---

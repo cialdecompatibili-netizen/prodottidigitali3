@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-prod-quaderno-attivita-prescolari-stampabile
+tr_hash: 45h
 ---

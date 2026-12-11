@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-cat-pasti
+tr_hash: 45h
 ---

@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-prod-schema-uncinetto-sciarpa-a-forma-di-gatto-in-pdf
+tr_hash: 45h
 ---

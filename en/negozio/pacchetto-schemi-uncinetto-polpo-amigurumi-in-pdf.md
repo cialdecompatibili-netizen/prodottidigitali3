@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-prod-pacchetto-schemi-uncinetto-polpo-amigurumi-in-pdf
+tr_hash: 45h
 ---

@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-cat-cv
+tr_hash: 45h
 ---

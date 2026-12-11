@@ -70,6 +70,72 @@
           "nome": "Wedding and invitations"
         }
       }
+    },
+    {
+      "nome": "Animali amigurumi",
+      "id": "uncinetto-animali",
+      "icona": "🧶",
+      "genitore": "uncinetto",
+      "tr": {
+        "en": {
+          "nome": "Amigurumi animals"
+        }
+      }
+    },
+    {
+      "nome": "Decorazioni e casa",
+      "id": "uncinetto-decorazioni",
+      "icona": "🧶",
+      "genitore": "uncinetto",
+      "tr": {
+        "en": {
+          "nome": "Decorations and home"
+        }
+      }
+    },
+    {
+      "nome": "Accessori e sciarpe",
+      "id": "uncinetto-accessori",
+      "icona": "🧶",
+      "genitore": "uncinetto",
+      "tr": {
+        "en": {
+          "nome": "Accessories and scarves"
+        }
+      }
+    },
+    {
+      "nome": "Giochi e peluche",
+      "id": "uncinetto-giochi",
+      "icona": "🧶",
+      "genitore": "uncinetto",
+      "tr": {
+        "en": {
+          "nome": "Toys and plush"
+        }
+      }
+    },
+    {
+      "nome": "Pacchetti e raccolte",
+      "id": "uncinetto-pacchetti",
+      "icona": "🧶",
+      "genitore": "uncinetto",
+      "tr": {
+        "en": {
+          "nome": "Bundles and collections"
+        }
+      }
+    },
+    {
+      "nome": "Per principianti",
+      "id": "uncinetto-principianti",
+      "icona": "🧶",
+      "genitore": "uncinetto",
+      "tr": {
+        "en": {
+          "nome": "For beginners"
+        }
+      }
     }
   ],
   "prodotti": [
@@ -217,7 +283,7 @@
       "tipo": "digitale",
       "id": "raccolta-schemi-uncinetto-animali",
       "nome": "Raccolta di schemi uncinetto: animali amigurumi in PDF",
-      "categoria": "uncinetto",
+      "categoria": "uncinetto-pacchetti",
       "prezzo_centesimi": 199,
       "descrizione": "Schemi all'uncinetto in PDF per piccoli animali amigurumi, adatti anche ai principianti.",
       "descrizione_completa": "Raccolta di schemi in PDF per realizzare animaletti amigurumi all'uncinetto, con istruzioni passo passo adatte anche a chi inizia. Scarichi subito i file.",
@@ -377,7 +443,7 @@
       "tipo": "digitale",
       "id": "schema-uncinetto-ghirlanda-scoiattolo-del-bosco-in-pdf",
       "nome": "Schema uncinetto ghirlanda scoiattolo del bosco in PDF",
-      "categoria": "uncinetto",
+      "categoria": "uncinetto-decorazioni",
       "prezzo_centesimi": 199,
       "descrizione": "Schema in PDF: ghirlanda autunnale a forma di scoiattolo amigurumi da realizzare all'uncinetto.",
       "descrizione_completa": "Schema in PDF da scaricare subito: ghirlanda autunnale a forma di scoiattolo amigurumi da realizzare all'uncinetto. Istruzioni passo passo, chiare e complete.",
@@ -397,7 +463,7 @@
       "tipo": "digitale",
       "id": "schema-uncinetto-gatto-a-pagnotta-amigurumi-a-bassa-cucitura-in-pdf",
       "nome": "Schema uncinetto gatto a pagnotta amigurumi a bassa cucitura in PDF",
-      "categoria": "uncinetto",
+      "categoria": "uncinetto-animali",
       "prezzo_centesimi": 199,
       "descrizione": "Schema in PDF: gatto a forma di pagnotta, peluche all'uncinetto con poche cuciture.",
       "descrizione_completa": "Schema in PDF da scaricare subito: gatto a forma di pagnotta, peluche all'uncinetto con poche cuciture. Istruzioni passo passo, chiare e complete.",
@@ -417,7 +483,7 @@
       "tipo": "digitale",
       "id": "pacchetto-schemi-uncinetto-polpo-amigurumi-in-pdf",
       "nome": "Pacchetto schemi uncinetto polpo amigurumi in PDF",
-      "categoria": "uncinetto",
+      "categoria": "uncinetto-pacchetti",
       "prezzo_centesimi": 199,
       "descrizione": "Schema in PDF: pacchetto di schemi per polpi amigurumi all'uncinetto.",
       "descrizione_completa": "Schema in PDF da scaricare subito: pacchetto di schemi per polpi amigurumi all'uncinetto. Istruzioni passo passo, chiare e complete.",
@@ -437,7 +503,7 @@
       "tipo": "digitale",
       "id": "schema-uncinetto-sciarpa-a-forma-di-gatto-in-pdf",
       "nome": "Schema uncinetto sciarpa a forma di gatto in PDF",
-      "categoria": "uncinetto",
+      "categoria": "uncinetto-accessori",
       "prezzo_centesimi": 199,
       "descrizione": "Schema in PDF: sciarpa a forma di gatto lavorata all'uncinetto.",
       "descrizione_completa": "Schema in PDF da scaricare subito: sciarpa a forma di gatto lavorata all'uncinetto. Istruzioni passo passo, chiare e complete.",
@@ -457,7 +523,7 @@
       "tipo": "digitale",
       "id": "schema-uncinetto-gamberetto-amigurumi-senza-cuciture-in-pdf",
       "nome": "Schema uncinetto gamberetto amigurumi senza cuciture in PDF",
-      "categoria": "uncinetto",
+      "categoria": "uncinetto-animali",
       "prezzo_centesimi": 199,
       "descrizione": "Schema in PDF: gamberetto amigurumi all'uncinetto, lavorato senza cuciture.",
       "descrizione_completa": "Schema in PDF da scaricare subito: gamberetto amigurumi all'uncinetto, lavorato senza cuciture. Istruzioni passo passo, chiare e complete.",
@@ -477,7 +543,7 @@
       "tipo": "digitale",
       "id": "schema-uncinetto-serpente-senza-cuciture-facile-per-principianti-in-pd",
       "nome": "Schema uncinetto serpente senza cuciture facile per principianti in PDF",
-      "categoria": "uncinetto",
+      "categoria": "uncinetto-principianti",
       "prezzo_centesimi": 199,
       "descrizione": "Schema in PDF: serpente all'uncinetto senza cuciture, facile per chi inizia.",
       "descrizione_completa": "Schema in PDF da scaricare subito: serpente all'uncinetto senza cuciture, facile per chi inizia. Istruzioni passo passo, chiare e complete.",
@@ -497,7 +563,7 @@
       "tipo": "digitale",
       "id": "schema-uncinetto-gioco-di-memoria-con-tartarughe-in-pdf",
       "nome": "Schema uncinetto gioco di memoria con tartarughe in PDF",
-      "categoria": "uncinetto",
+      "categoria": "uncinetto-giochi",
       "prezzo_centesimi": 199,
       "descrizione": "Schema in PDF: gioco di memoria con tartarughe da realizzare all'uncinetto.",
       "descrizione_completa": "Schema in PDF da scaricare subito: gioco di memoria con tartarughe da realizzare all'uncinetto. Istruzioni passo passo, chiare e complete.",
@@ -517,7 +583,7 @@
       "tipo": "digitale",
       "id": "schema-uncinetto-orsacchiotto-amigurumi-in-pdf",
       "nome": "Schema uncinetto orsacchiotto amigurumi in PDF",
-      "categoria": "uncinetto",
+      "categoria": "uncinetto-giochi",
       "prezzo_centesimi": 199,
       "descrizione": "Schema in PDF: orsacchiotto amigurumi all'uncinetto, adatto anche a chi inizia.",
       "descrizione_completa": "Schema in PDF da scaricare subito: orsacchiotto amigurumi all'uncinetto, adatto anche a chi inizia. Istruzioni passo passo, chiare e complete.",
@@ -530,6 +596,196 @@
           "descrizione": "PDF pattern: crochet teddy bear amigurumi, beginner friendly.",
           "descrizione_completa": "PDF pattern to download instantly: crochet teddy bear amigurumi, beginner friendly. Clear, complete step-by-step instructions.",
           "immagine": "assets/images/prodotti/schema-uncinetto-orsacchiotto-amigurumi-in-pdf-en.webp?v=1"
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "schema-uncinetto-coniglietto-amigurumi-in-pdf",
+      "nome": "Schema uncinetto coniglietto amigurumi in PDF",
+      "categoria": "uncinetto-animali",
+      "prezzo_centesimi": 199,
+      "descrizione": "Schema in PDF: coniglietto amigurumi all'uncinetto, adatto anche a chi inizia.",
+      "descrizione_completa": "Schema in PDF: coniglietto amigurumi all'uncinetto, adatto anche a chi inizia. Scarichi subito i file.",
+      "immagine": "",
+      "icona": "🧶",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crochet Bunny Amigurumi Pattern PDF",
+          "descrizione": "PDF pattern: crochet bunny amigurumi, beginner friendly.",
+          "descrizione_completa": "PDF pattern: crochet bunny amigurumi, beginner friendly. Download the files instantly."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "schema-uncinetto-volpe-amigurumi-in-pdf",
+      "nome": "Schema uncinetto volpe amigurumi in PDF",
+      "categoria": "uncinetto-animali",
+      "prezzo_centesimi": 199,
+      "descrizione": "Schema in PDF: volpe amigurumi all'uncinetto, con istruzioni passo passo.",
+      "descrizione_completa": "Schema in PDF: volpe amigurumi all'uncinetto, con istruzioni passo passo. Scarichi subito i file.",
+      "immagine": "",
+      "icona": "🧶",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crochet Fox Amigurumi Pattern PDF",
+          "descrizione": "PDF pattern: crochet fox amigurumi, with step-by-step instructions.",
+          "descrizione_completa": "PDF pattern: crochet fox amigurumi, with step-by-step instructions. Download the files instantly."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "schema-uncinetto-sottobicchieri-a-fiore-in-pdf",
+      "nome": "Schema uncinetto sottobicchieri a fiore in PDF",
+      "categoria": "uncinetto-decorazioni",
+      "prezzo_centesimi": 199,
+      "descrizione": "Schema in PDF: sottobicchieri a fiore all'uncinetto per la tavola.",
+      "descrizione_completa": "Schema in PDF: sottobicchieri a fiore all'uncinetto per la tavola. Scarichi subito i file.",
+      "immagine": "",
+      "icona": "🧶",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crochet Flower Coasters Pattern PDF",
+          "descrizione": "PDF pattern: crochet flower coasters for the table.",
+          "descrizione_completa": "PDF pattern: crochet flower coasters for the table. Download the files instantly."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "schema-uncinetto-ghirlanda-di-fiori-in-pdf",
+      "nome": "Schema uncinetto ghirlanda di fiori in PDF",
+      "categoria": "uncinetto-decorazioni",
+      "prezzo_centesimi": 199,
+      "descrizione": "Schema in PDF: ghirlanda di fiori all'uncinetto per decorare la casa.",
+      "descrizione_completa": "Schema in PDF: ghirlanda di fiori all'uncinetto per decorare la casa. Scarichi subito i file.",
+      "immagine": "",
+      "icona": "🧶",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crochet Flower Garland Pattern PDF",
+          "descrizione": "PDF pattern: crochet flower garland to decorate the home.",
+          "descrizione_completa": "PDF pattern: crochet flower garland to decorate the home. Download the files instantly."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "schema-uncinetto-cappellino-neonato-in-pdf",
+      "nome": "Schema uncinetto cappellino per neonato in PDF",
+      "categoria": "uncinetto-accessori",
+      "prezzo_centesimi": 199,
+      "descrizione": "Schema in PDF: cappellino morbido per neonato all'uncinetto.",
+      "descrizione_completa": "Schema in PDF: cappellino morbido per neonato all'uncinetto. Scarichi subito i file.",
+      "immagine": "",
+      "icona": "🧶",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crochet Baby Hat Pattern PDF",
+          "descrizione": "PDF pattern: soft crochet baby hat.",
+          "descrizione_completa": "PDF pattern: soft crochet baby hat. Download the files instantly."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "schema-uncinetto-borsa-a-rete-in-pdf",
+      "nome": "Schema uncinetto borsa a rete in PDF",
+      "categoria": "uncinetto-accessori",
+      "prezzo_centesimi": 199,
+      "descrizione": "Schema in PDF: borsa a rete all'uncinetto, leggera e capiente.",
+      "descrizione_completa": "Schema in PDF: borsa a rete all'uncinetto, leggera e capiente. Scarichi subito i file.",
+      "immagine": "",
+      "icona": "🧶",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crochet Market Bag Pattern PDF",
+          "descrizione": "PDF pattern: light, roomy crochet market bag.",
+          "descrizione_completa": "PDF pattern: light, roomy crochet market bag. Download the files instantly."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "schema-uncinetto-fattoria-in-miniatura-in-pdf",
+      "nome": "Schema uncinetto fattoria in miniatura in PDF",
+      "categoria": "uncinetto-giochi",
+      "prezzo_centesimi": 199,
+      "descrizione": "Schema in PDF: animali della fattoria in miniatura all'uncinetto.",
+      "descrizione_completa": "Schema in PDF: animali della fattoria in miniatura all'uncinetto. Scarichi subito i file.",
+      "immagine": "",
+      "icona": "🧶",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crochet Miniature Farm Pattern PDF",
+          "descrizione": "PDF pattern: miniature crochet farm animals.",
+          "descrizione_completa": "PDF pattern: miniature crochet farm animals. Download the files instantly."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "pacchetto-schemi-uncinetto-animali-del-bosco-in-pdf",
+      "nome": "Pacchetto schemi uncinetto animali del bosco in PDF",
+      "categoria": "uncinetto-pacchetti",
+      "prezzo_centesimi": 199,
+      "descrizione": "Schema in PDF: pacchetto di schemi per animali del bosco all'uncinetto.",
+      "descrizione_completa": "Schema in PDF: pacchetto di schemi per animali del bosco all'uncinetto. Scarichi subito i file.",
+      "immagine": "",
+      "icona": "🧶",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crochet Woodland Animals Pattern Bundle PDF",
+          "descrizione": "PDF pattern: bundle of crochet woodland animal patterns.",
+          "descrizione_completa": "PDF pattern: bundle of crochet woodland animal patterns. Download the files instantly."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "guida-punti-base-uncinetto-in-pdf",
+      "nome": "Guida ai punti base dell'uncinetto in PDF",
+      "categoria": "uncinetto-principianti",
+      "prezzo_centesimi": 199,
+      "descrizione": "Guida in PDF: i punti base dell'uncinetto spiegati passo passo.",
+      "descrizione_completa": "Guida in PDF: i punti base dell'uncinetto spiegati passo passo. Scarichi subito i file.",
+      "immagine": "",
+      "icona": "🧶",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crochet Basic Stitches Guide PDF",
+          "descrizione": "PDF guide: the basic crochet stitches explained step by step.",
+          "descrizione_completa": "PDF guide: the basic crochet stitches explained step by step. Download the files instantly."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "schema-uncinetto-quadrato-della-nonna-in-pdf",
+      "nome": "Schema uncinetto quadrato della nonna per principianti in PDF",
+      "categoria": "uncinetto-principianti",
+      "prezzo_centesimi": 199,
+      "descrizione": "Schema in PDF: quadrato della nonna all'uncinetto, il primo lavoro ideale.",
+      "descrizione_completa": "Schema in PDF: quadrato della nonna all'uncinetto, il primo lavoro ideale. Scarichi subito i file.",
+      "immagine": "",
+      "icona": "🧶",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crochet Granny Square Pattern for Beginners PDF",
+          "descrizione": "PDF pattern: crochet granny square, the ideal first project.",
+          "descrizione_completa": "PDF pattern: crochet granny square, the ideal first project. Download the files instantly."
         }
       }
     }

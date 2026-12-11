@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-prod-schema-uncinetto-gamberetto-amigurumi-senza-cuciture-in-pdf
+tr_hash: 45h
 ---

@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-prod-menu-settimanale-lista-spesa-sheets
+tr_hash: 45h
 ---

@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-cat-budget
+tr_hash: 45h
 ---

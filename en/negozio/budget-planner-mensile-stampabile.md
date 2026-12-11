@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-prod-budget-planner-mensile-stampabile
+tr_hash: 45h
 ---

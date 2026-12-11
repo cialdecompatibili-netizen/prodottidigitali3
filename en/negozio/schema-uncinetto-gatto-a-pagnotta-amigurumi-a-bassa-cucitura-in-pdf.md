@@ -8,4 +8,5 @@ lang: en
 locale: en
 tr: tradotto
 ref: shop-prod-schema-uncinetto-gatto-a-pagnotta-amigurumi-a-bassa-cucitura-in-pdf
+tr_hash: 45h
 ---
