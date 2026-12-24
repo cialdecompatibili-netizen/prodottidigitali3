@@ -1,9 +1,9 @@
 ---
 layout: negozio-prodotto
-title: "Crochet Animal Amigurumi Pattern Collection PDF"
+title: "Amigurumi Animal Crochet Patterns PDF Collection"
 pid: raccolta-schemi-uncinetto-animali
 permalink: /en/shop/crochet-animal-patterns-collection/
-description: "Crochet patterns in PDF for small amigurumi animals, beginner friendly."
+description: "Amigurumi animal crochet pattern collection in PDF: step-by-step instructions, suited to beginners."
 lang: en
 locale: en
 tr: tradotto

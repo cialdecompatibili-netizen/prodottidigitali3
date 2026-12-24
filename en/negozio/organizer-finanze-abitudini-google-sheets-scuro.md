@@ -1,9 +1,9 @@
 ---
 layout: negozio-prodotto
-title: "Dark Mode Finance and Habits Organizer for Google Sheets"
+title: "Dark Mode Budget and Habit Tracker for Google Sheets"
 pid: organizer-finanze-abitudini-google-sheets-scuro
 permalink: /en/shop/dark-finance-habits-organizer-sheets/
-description: "Dark mode Google Sheets with a monthly budget, habit tracker and savings goals."
+description: "Dark mode Google Sheets template: monthly budget, habit tracker and savings goals in three linked tabs."
 lang: en
 locale: en
 tr: tradotto

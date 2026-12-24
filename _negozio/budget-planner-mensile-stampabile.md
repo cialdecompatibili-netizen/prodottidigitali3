@@ -1,8 +1,8 @@
 ---
 layout: negozio-prodotto
-title: "Budget planner mensile stampabile: entrate, spese e risparmi"
+title: "Budget planner mensile da stampare (PDF): spese e risparmi"
 pid: budget-planner-mensile-stampabile
 permalink: /negozio/budget-planner-mensile-stampabile/
-description: "Pagine PDF da stampare per tenere sotto controllo entrate, spese e risparmi ogni mese."
+description: "Budget planner mensile da stampare in PDF: segna entrate, spese fisse e variabili e obiettivi di risparmio, con riepilogo annuale."
 ref: shop-prod-budget-planner-mensile-stampabile
 ---
