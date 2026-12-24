@@ -33,7 +33,7 @@ def main(pid, push=True):
     old = e[0] if e else {}
     new = dict(tipo='digitale', id=pid, nome=it['nome'], categoria=cat['id'], prezzo_centesimi=199, descrizione=it['descrizione'],
                descrizione_completa=it['descrizione_completa'], immagine=old.get('immagine', 'assets/images/prodotti/%s.webp?v=0' % pid), icona=s.get('icona', cat.get('icona', '\U0001F4E6')),
-               visibile=True, tr=dict(en=dict(nome=en['nome'], descrizione=en['descrizione'], descrizione_completa=en['descrizione_completa'],
+               visibile=s.get('visibile', True), tr=dict(en=dict(nome=en['nome'], descrizione=en['descrizione'], descrizione_completa=en['descrizione_completa'],
                immagine=old.get('tr', {}).get('en', {}).get('immagine', 'assets/images/prodotti/%s-en.webp?v=0' % pid))))
     if e: c['prodotti'][c['prodotti'].index(old)] = new
     else: c['prodotti'].append(new)
