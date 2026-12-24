@@ -3,6 +3,7 @@ ref: categoria
 title: "Categoria"
 layout: single
 permalink: /categoria/
+sitemap: false
 author_profile: false
 classes: wide
 ---
@@ -54,7 +55,7 @@ const SITE_POSTS = [
   const params = new URLSearchParams(window.location.search);
   const cat = params.get('cat') || '';
   const container = document.getElementById('cat-container');
-  if(!cat){ container.innerHTML = '<div class="cat-empty">Nessuna categoria specificata.</div>'; return; }
+  if(!cat){ location.replace('../categorie/'); return; }
 
   const CAT_DATA = {{ site.data.categorie | jsonify }};
   const catInfo = (CAT_DATA||[]).find(c => c.nome === cat) || {};
