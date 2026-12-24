@@ -7,6 +7,9 @@ classes: wide
 ---
 
 <style>
+.cg-pills{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .8rem}
+.cg-pills a{padding:.35rem .9rem;border:1px solid #e3e6ea;border-radius:999px;font-size:.85rem;color:#14181f;text-decoration:none !important}
+.cg-pills a:hover{border-color:var(--t-accent,#1f3a5f);color:var(--t-accent,#1f3a5f)}
 .cg-sec{margin:0 0 3rem}
 .cg-head h2{margin:0 0 .3rem !important;text-transform:capitalize;font-size:1.8rem}
 .cg-head p{margin:0 0 1.4rem !important;color:#666;max-width:46rem}
@@ -17,6 +20,25 @@ classes: wide
 .cg-card p{margin:0 0 1rem !important;font-size:.9rem;line-height:1.55;color:#666;flex:1}
 .cg-card span{font-weight:700;font-size:.9rem;color:var(--t-accent,#3f6b00)}
 </style>
+
+{%- comment -%}
+PILLOLE: lette da _data/catalogo.json. Riga 1 = reparti (senza "genitore"), riga 2 = sottocategorie.
+Per aggiungere/rinominare una categoria si modifica SOLO catalogo.json; la pagina di una categoria nuova è _negozio/categoria-<id>.md (la crea automation/nuovo_prodotto.py).
+{%- endcomment -%}
+<nav class="cg-pills" aria-label="Categorie">
+{%- for c in site.data.catalogo.categorie -%}
+{%- unless c.genitore %}
+<a href="{% include shop-url.html k="cat" id=c.id %}">{{ c.nome }}</a>
+{%- endunless -%}
+{%- endfor %}
+</nav>
+<nav class="cg-pills" aria-label="Sottocategorie" style="margin-bottom:2rem">
+{%- for c in site.data.catalogo.categorie -%}
+{%- if c.genitore %}
+<a href="{% include shop-url.html k="cat" id=c.id %}">{{ c.nome }}</a>
+{%- endif -%}
+{%- endfor %}
+</nav>
 
 {% assign cats = site.categories | sort %}
 {% for cat in cats %}
