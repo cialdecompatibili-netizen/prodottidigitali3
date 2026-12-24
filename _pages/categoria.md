@@ -34,7 +34,7 @@ classes: wide
 }
 </style>
 
-<a class="cat-back" href="{{ '/categorie/' | relative_url }}">← Tutte le categorie</a>
+<a class="cat-back" href="{{ '/negozio/' | relative_url }}">← Tutte le categorie</a>
 <div id="cat-container"><div class="cat-empty">Caricamento...</div></div>
 
 <script>
@@ -55,7 +55,7 @@ const SITE_POSTS = [
   const params = new URLSearchParams(window.location.search);
   const cat = params.get('cat') || '';
   const container = document.getElementById('cat-container');
-  if(!cat){ location.replace('../categorie/'); return; }
+  if(!cat){ location.replace('../negozio/'); return; }
 
   const CAT_DATA = {{ site.data.categorie | jsonify }};
   const catInfo = (CAT_DATA||[]).find(c => c.nome === cat) || {};

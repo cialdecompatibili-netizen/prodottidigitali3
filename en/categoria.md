@@ -37,7 +37,7 @@ permalink: /en/category/
 }
 </style>
 
-<a class="cat-back" href="{{ '/categorie/' | relative_url }}">← All categories</a>
+<a class="cat-back" href="{{ '/negozio/' | relative_url }}">← All categories</a>
 <div id="cat-container"><div class="cat-empty">Loading...</div></div>
 
 <script>
