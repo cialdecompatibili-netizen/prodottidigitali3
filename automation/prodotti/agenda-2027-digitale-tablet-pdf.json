@@ -1,0 +1,28 @@
+{
+ "categoria": {
+  "id": "planner",
+  "it": "Planner",
+  "en": "Planners",
+  "slug_en": "planners",
+  "icona": "📒"
+ },
+ "slug_en": "2027-digital-planner-for-tablet-pdf",
+ "icona": "📒",
+ "visibile": false,
+ "it": {
+  "nome": "Agenda 2027 digitale per tablet in PDF",
+  "descrizione": "Agenda 2027 digitale per tablet in PDF: per pianificare l’anno direttamente sul tablet.",
+  "descrizione_completa": "Agenda 2027 digitale per tablet in PDF: per pianificare l’anno direttamente sul tablet.\n\nFile digitale: non ricevi nulla di fisico."
+ },
+ "en": {
+  "nome": "2027 Digital Planner for Tablet PDF",
+  "descrizione": "2027 Digital Planner for Tablet PDF: to plan the year on your tablet.",
+  "descrizione_completa": "2027 Digital Planner for Tablet PDF: to plan the year on your tablet.\n\nDigital file: nothing physical is shipped."
+ },
+ "foto": {
+  "cosa": "2027 Digital Planner for Tablet PDF",
+  "originale": "product photo of a tablet with a blank minimal planner page and a stylus, no text, soft natural light, soft shadow",
+  "it": "",
+  "en": ""
+ }
+}

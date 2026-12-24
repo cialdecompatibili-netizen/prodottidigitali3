@@ -1,0 +1,28 @@
+{
+ "categoria": {
+  "id": "budget",
+  "it": "Budget",
+  "en": "Budget",
+  "slug_en": "budget",
+  "icona": "💶"
+ },
+ "slug_en": "debt-payoff-tracker-spreadsheet",
+ "icona": "💶",
+ "visibile": false,
+ "it": {
+  "nome": "Foglio per estinguere debiti e rate",
+  "descrizione": "Foglio per estinguere debiti e rate: per seguire rate e debiti fino all’ultimo pagamento.",
+  "descrizione_completa": "Foglio per estinguere debiti e rate: per seguire rate e debiti fino all’ultimo pagamento.\n\nFile digitale: non ricevi nulla di fisico."
+ },
+ "en": {
+  "nome": "Debt Payoff Tracker Spreadsheet",
+  "descrizione": "Debt Payoff Tracker Spreadsheet: to track instalments and debts until the last payment.",
+  "descrizione_completa": "Debt Payoff Tracker Spreadsheet: to track instalments and debts until the last payment.\n\nDigital file: nothing physical is shipped."
+ },
+ "foto": {
+  "cosa": "Debt Payoff Tracker Spreadsheet",
+  "originale": "product photo of a laptop with a blank spreadsheet grid, calculator and coins, no text, soft natural light, soft shadow",
+  "it": "",
+  "en": ""
+ }
+}

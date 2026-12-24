@@ -1,0 +1,28 @@
+{
+ "categoria": {
+  "id": "budget",
+  "it": "Budget",
+  "en": "Budget",
+  "slug_en": "budget",
+  "icona": "💶"
+ },
+ "slug_en": "bill-payment-tracker",
+ "icona": "💶",
+ "visibile": false,
+ "it": {
+  "nome": "Scadenzario bollette e spese fisse",
+  "descrizione": "Scadenzario bollette e spese fisse: per non dimenticare bollette e scadenze.",
+  "descrizione_completa": "Scadenzario bollette e spese fisse: per non dimenticare bollette e scadenze.\n\nFile digitale: non ricevi nulla di fisico."
+ },
+ "en": {
+  "nome": "Bill Payment Tracker",
+  "descrizione": "Bill Payment Tracker: to never miss a bill.",
+  "descrizione_completa": "Bill Payment Tracker: to never miss a bill.\n\nDigital file: nothing physical is shipped."
+ },
+ "foto": {
+  "cosa": "Bill Payment Tracker",
+  "originale": "product photo of bills, a blank calendar page and a pen on a desk, no text, soft natural light, soft shadow",
+  "it": "",
+  "en": ""
+ }
+}

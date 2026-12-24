@@ -1,0 +1,28 @@
+{
+ "categoria": {
+  "id": "budget",
+  "it": "Budget",
+  "en": "Budget",
+  "slug_en": "budget",
+  "icona": "💶"
+ },
+ "slug_en": "paycheck-budget-for-google-sheets",
+ "icona": "💶",
+ "visibile": false,
+ "it": {
+  "nome": "Budget per stipendio in Google Fogli",
+  "descrizione": "Budget per stipendio in Google Fogli: per dividere ogni stipendio tra spese e risparmi.",
+  "descrizione_completa": "Budget per stipendio in Google Fogli: per dividere ogni stipendio tra spese e risparmi.\n\nFile digitale: non ricevi nulla di fisico."
+ },
+ "en": {
+  "nome": "Paycheck Budget for Google Sheets",
+  "descrizione": "Paycheck Budget for Google Sheets: to split each paycheck between expenses and savings.",
+  "descrizione_completa": "Paycheck Budget for Google Sheets: to split each paycheck between expenses and savings.\n\nDigital file: nothing physical is shipped."
+ },
+ "foto": {
+  "cosa": "Paycheck Budget for Google Sheets",
+  "originale": "product photo of a laptop with a blank spreadsheet, envelope and coins, no text, soft natural light, soft shadow",
+  "it": "",
+  "en": ""
+ }
+}

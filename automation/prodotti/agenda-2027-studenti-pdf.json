@@ -1,0 +1,28 @@
+{
+ "categoria": {
+  "id": "planner",
+  "it": "Planner",
+  "en": "Planners",
+  "slug_en": "planners",
+  "icona": "📒"
+ },
+ "slug_en": "2027-student-planner-pdf",
+ "icona": "📒",
+ "visibile": false,
+ "it": {
+  "nome": "Agenda 2027 per studenti in PDF",
+  "descrizione": "Agenda 2027 per studenti in PDF: per organizzare studio, compiti ed esami.",
+  "descrizione_completa": "Agenda 2027 per studenti in PDF: per organizzare studio, compiti ed esami.\n\nFile digitale: non ricevi nulla di fisico."
+ },
+ "en": {
+  "nome": "2027 Student Planner PDF",
+  "descrizione": "2027 Student Planner PDF: to organise study, homework and exams.",
+  "descrizione_completa": "2027 Student Planner PDF: to organise study, homework and exams.\n\nDigital file: nothing physical is shipped."
+ },
+ "foto": {
+  "cosa": "2027 Student Planner PDF",
+  "originale": "product photo of an open student planner with blank pages, highlighters and headphones, no text, soft natural light, soft shadow",
+  "it": "",
+  "en": ""
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "categoria": {
+  "id": "pasti",
+  "it": "Pasti",
+  "en": "Meals",
+  "slug_en": "meals",
+  "icona": "🍽"
+ },
+ "slug_en": "weekly-meal-planner-with-shopping-list-pdf",
+ "icona": "🍽",
+ "visibile": false,
+ "it": {
+  "nome": "Meal planner settimanale con lista della spesa in PDF",
+  "descrizione": "Meal planner settimanale con lista della spesa in PDF: per decidere i pasti e fare la spesa.",
+  "descrizione_completa": "Meal planner settimanale con lista della spesa in PDF: per decidere i pasti e fare la spesa.\n\nFile digitale: non ricevi nulla di fisico."
+ },
+ "en": {
+  "nome": "Weekly Meal Planner with Shopping List PDF",
+  "descrizione": "Weekly Meal Planner with Shopping List PDF: to plan meals and shop.",
+  "descrizione_completa": "Weekly Meal Planner with Shopping List PDF: to plan meals and shop.\n\nDigital file: nothing physical is shipped."
+ },
+ "foto": {
+  "cosa": "Weekly Meal Planner with Shopping List PDF",
+  "originale": "product photo of a blank weekly planner sheet with fresh vegetables, no text, soft natural light, soft shadow",
+  "it": "",
+  "en": ""
+ }
+}

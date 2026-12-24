@@ -1,0 +1,28 @@
+{
+ "categoria": {
+  "id": "planner",
+  "it": "Planner",
+  "en": "Planners",
+  "slug_en": "planners",
+  "icona": "📒"
+ },
+ "slug_en": "2027-family-planner-pdf",
+ "icona": "📒",
+ "visibile": false,
+ "it": {
+  "nome": "Agenda 2027 per la famiglia in PDF",
+  "descrizione": "Agenda 2027 per la famiglia in PDF: per segnare gli impegni di tutta la famiglia.",
+  "descrizione_completa": "Agenda 2027 per la famiglia in PDF: per segnare gli impegni di tutta la famiglia.\n\nFile digitale: non ricevi nulla di fisico."
+ },
+ "en": {
+  "nome": "2027 Family Planner PDF",
+  "descrizione": "2027 Family Planner PDF: to keep track of family commitments.",
+  "descrizione_completa": "2027 Family Planner PDF: to keep track of family commitments.\n\nDigital file: nothing physical is shipped."
+ },
+ "foto": {
+  "cosa": "2027 Family Planner PDF",
+  "originale": "product photo of an open family planner with blank pages on a kitchen table with a mug, no text, soft natural light, soft shadow",
+  "it": "",
+  "en": ""
+ }
+}
