@@ -766,14 +766,15 @@
       "prezzo_centesimi": 199,
       "descrizione": "Guida in PDF: i punti base dell'uncinetto spiegati passo passo.",
       "descrizione_completa": "Guida in PDF: i punti base dell'uncinetto spiegati passo passo. Scarichi subito i file.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/guida-punti-base-uncinetto-in-pdf.webp?v=1",
       "icona": "🧶",
       "visibile": true,
       "tr": {
         "en": {
           "nome": "Crochet Basic Stitches Guide PDF",
           "descrizione": "PDF guide: the basic crochet stitches explained step by step.",
-          "descrizione_completa": "PDF guide: the basic crochet stitches explained step by step. Download the files instantly."
+          "descrizione_completa": "PDF guide: the basic crochet stitches explained step by step. Download the files instantly.",
+          "immagine": "assets/images/prodotti/guida-punti-base-uncinetto-in-pdf-en.webp?v=1"
         }
       }
     },
