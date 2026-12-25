@@ -747,14 +747,15 @@
       "prezzo_centesimi": 199,
       "descrizione": "Schema in PDF: pacchetto di schemi per animali del bosco all'uncinetto.",
       "descrizione_completa": "Schema in PDF: pacchetto di schemi per animali del bosco all'uncinetto. Scarichi subito i file.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/pacchetto-schemi-uncinetto-animali-del-bosco-in-pdf.webp?v=1",
       "icona": "🧶",
       "visibile": true,
       "tr": {
         "en": {
           "nome": "Crochet Woodland Animals Pattern Bundle PDF",
           "descrizione": "PDF pattern: bundle of crochet woodland animal patterns.",
-          "descrizione_completa": "PDF pattern: bundle of crochet woodland animal patterns. Download the files instantly."
+          "descrizione_completa": "PDF pattern: bundle of crochet woodland animal patterns. Download the files instantly.",
+          "immagine": "assets/images/prodotti/pacchetto-schemi-uncinetto-animali-del-bosco-in-pdf-en.webp?v=1"
         }
       }
     },
@@ -786,14 +787,15 @@
       "prezzo_centesimi": 199,
       "descrizione": "Schema in PDF: quadrato della nonna all'uncinetto, il primo lavoro ideale.",
       "descrizione_completa": "Schema in PDF: quadrato della nonna all'uncinetto, il primo lavoro ideale. Scarichi subito i file.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/schema-uncinetto-quadrato-della-nonna-in-pdf.webp?v=1",
       "icona": "🧶",
       "visibile": true,
       "tr": {
         "en": {
           "nome": "Crochet Granny Square Pattern for Beginners PDF",
           "descrizione": "PDF pattern: crochet granny square, the ideal first project.",
-          "descrizione_completa": "PDF pattern: crochet granny square, the ideal first project. Download the files instantly."
+          "descrizione_completa": "PDF pattern: crochet granny square, the ideal first project. Download the files instantly.",
+          "immagine": "assets/images/prodotti/schema-uncinetto-quadrato-della-nonna-in-pdf-en.webp?v=1"
         }
       }
     },
@@ -965,7 +967,7 @@
       "prezzo_centesimi": 199,
       "descrizione": "Agenda 2027 per insegnanti in PDF: per organizzare lezioni, classi e scadenze.",
       "descrizione_completa": "Agenda 2027 per insegnanti in PDF: per organizzare lezioni, classi e scadenze.\n\nFile digitale: non ricevi nulla di fisico.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/agenda-2027-insegnanti-pdf.webp?v=1",
       "icona": "📒",
       "visibile": false,
       "tr": {
@@ -973,7 +975,7 @@
           "nome": "2027 Teacher Planner PDF",
           "descrizione": "2027 Teacher Planner PDF: to organise lessons, classes and deadlines.",
           "descrizione_completa": "2027 Teacher Planner PDF: to organise lessons, classes and deadlines.\n\nDigital file: nothing physical is shipped.",
-          "immagine": ""
+          "immagine": "assets/images/prodotti/agenda-2027-insegnanti-pdf-en.webp?v=1"
         }
       }
     },
@@ -985,7 +987,7 @@
       "prezzo_centesimi": 199,
       "descrizione": "Agenda 2027 per studenti in PDF: per organizzare studio, compiti ed esami.",
       "descrizione_completa": "Agenda 2027 per studenti in PDF: per organizzare studio, compiti ed esami.\n\nFile digitale: non ricevi nulla di fisico.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/agenda-2027-studenti-pdf.webp?v=1",
       "icona": "📒",
       "visibile": false,
       "tr": {
@@ -993,7 +995,7 @@
           "nome": "2027 Student Planner PDF",
           "descrizione": "2027 Student Planner PDF: to organise study, homework and exams.",
           "descrizione_completa": "2027 Student Planner PDF: to organise study, homework and exams.\n\nDigital file: nothing physical is shipped.",
-          "immagine": ""
+          "immagine": "assets/images/prodotti/agenda-2027-studenti-pdf-en.webp?v=1"
         }
       }
     },
@@ -1005,7 +1007,7 @@
       "prezzo_centesimi": 199,
       "descrizione": "Agenda 2027 per la famiglia in PDF: per segnare gli impegni di tutta la famiglia.",
       "descrizione_completa": "Agenda 2027 per la famiglia in PDF: per segnare gli impegni di tutta la famiglia.\n\nFile digitale: non ricevi nulla di fisico.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/agenda-2027-famiglia-pdf.webp?v=1",
       "icona": "📒",
       "visibile": false,
       "tr": {
@@ -1013,7 +1015,7 @@
           "nome": "2027 Family Planner PDF",
           "descrizione": "2027 Family Planner PDF: to keep track of family commitments.",
           "descrizione_completa": "2027 Family Planner PDF: to keep track of family commitments.\n\nDigital file: nothing physical is shipped.",
-          "immagine": ""
+          "immagine": "assets/images/prodotti/agenda-2027-famiglia-pdf-en.webp?v=1"
         }
       }
     },
@@ -1025,7 +1027,7 @@
       "prezzo_centesimi": 199,
       "descrizione": "Agenda 2027 digitale per tablet in PDF: per pianificare l’anno direttamente sul tablet.",
       "descrizione_completa": "Agenda 2027 digitale per tablet in PDF: per pianificare l’anno direttamente sul tablet.\n\nFile digitale: non ricevi nulla di fisico.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/agenda-2027-digitale-tablet-pdf.webp?v=1",
       "icona": "📒",
       "visibile": false,
       "tr": {
@@ -1033,7 +1035,7 @@
           "nome": "2027 Digital Planner for Tablet PDF",
           "descrizione": "2027 Digital Planner for Tablet PDF: to plan the year on your tablet.",
           "descrizione_completa": "2027 Digital Planner for Tablet PDF: to plan the year on your tablet.\n\nDigital file: nothing physical is shipped.",
-          "immagine": ""
+          "immagine": "assets/images/prodotti/agenda-2027-digitale-tablet-pdf-en.webp?v=1"
         }
       }
     },
@@ -1045,7 +1047,7 @@
       "prezzo_centesimi": 199,
       "descrizione": "Foglio per estinguere debiti e rate: per seguire rate e debiti fino all’ultimo pagamento.",
       "descrizione_completa": "Foglio per estinguere debiti e rate: per seguire rate e debiti fino all’ultimo pagamento.\n\nFile digitale: non ricevi nulla di fisico.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/piano-estinzione-debiti-foglio.webp?v=1",
       "icona": "💶",
       "visibile": false,
       "tr": {
@@ -1053,7 +1055,7 @@
           "nome": "Debt Payoff Tracker Spreadsheet",
           "descrizione": "Debt Payoff Tracker Spreadsheet: to track instalments and debts until the last payment.",
           "descrizione_completa": "Debt Payoff Tracker Spreadsheet: to track instalments and debts until the last payment.\n\nDigital file: nothing physical is shipped.",
-          "immagine": ""
+          "immagine": "assets/images/prodotti/piano-estinzione-debiti-foglio-en.webp?v=1"
         }
       }
     },
@@ -1065,7 +1067,7 @@
       "prezzo_centesimi": 199,
       "descrizione": "Budget per stipendio in Google Fogli: per dividere ogni stipendio tra spese e risparmi.",
       "descrizione_completa": "Budget per stipendio in Google Fogli: per dividere ogni stipendio tra spese e risparmi.\n\nFile digitale: non ricevi nulla di fisico.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/budget-stipendio-google-fogli.webp?v=1",
       "icona": "💶",
       "visibile": false,
       "tr": {
@@ -1073,7 +1075,7 @@
           "nome": "Paycheck Budget for Google Sheets",
           "descrizione": "Paycheck Budget for Google Sheets: to split each paycheck between expenses and savings.",
           "descrizione_completa": "Paycheck Budget for Google Sheets: to split each paycheck between expenses and savings.\n\nDigital file: nothing physical is shipped.",
-          "immagine": ""
+          "immagine": "assets/images/prodotti/budget-stipendio-google-fogli-en.webp?v=1"
         }
       }
     },
@@ -1085,7 +1087,7 @@
       "prezzo_centesimi": 199,
       "descrizione": "Scadenzario bollette e spese fisse: per non dimenticare bollette e scadenze.",
       "descrizione_completa": "Scadenzario bollette e spese fisse: per non dimenticare bollette e scadenze.\n\nFile digitale: non ricevi nulla di fisico.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/scadenzario-bollette-foglio.webp?v=1",
       "icona": "💶",
       "visibile": false,
       "tr": {
@@ -1093,7 +1095,7 @@
           "nome": "Bill Payment Tracker",
           "descrizione": "Bill Payment Tracker: to never miss a bill.",
           "descrizione_completa": "Bill Payment Tracker: to never miss a bill.\n\nDigital file: nothing physical is shipped.",
-          "immagine": ""
+          "immagine": "assets/images/prodotti/scadenzario-bollette-foglio-en.webp?v=1"
         }
       }
     },
@@ -1125,7 +1127,7 @@
       "prezzo_centesimi": 199,
       "descrizione": "Schema uncinetto portachiavi fragola in PDF: per realizzare un portachiavi a fragola.",
       "descrizione_completa": "Schema uncinetto portachiavi fragola in PDF: per realizzare un portachiavi a fragola.\n\nFile digitale: non ricevi nulla di fisico.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/schema-uncinetto-portachiavi-fragola-in-pdf.webp?v=1",
       "icona": "🧶",
       "visibile": false,
       "tr": {
@@ -1133,7 +1135,7 @@
           "nome": "Crochet Strawberry Keychain Pattern PDF",
           "descrizione": "Crochet Strawberry Keychain Pattern PDF: to crochet a strawberry keychain.",
           "descrizione_completa": "Crochet Strawberry Keychain Pattern PDF: to crochet a strawberry keychain.\n\nDigital file: nothing physical is shipped.",
-          "immagine": ""
+          "immagine": "assets/images/prodotti/schema-uncinetto-portachiavi-fragola-in-pdf-en.webp?v=1"
         }
       }
     },
@@ -1145,7 +1147,7 @@
       "prezzo_centesimi": 199,
       "descrizione": "Schema uncinetto coniglietto pasquale in PDF: per realizzare un coniglietto di Pasqua.",
       "descrizione_completa": "Schema uncinetto coniglietto pasquale in PDF: per realizzare un coniglietto di Pasqua.\n\nFile digitale: non ricevi nulla di fisico.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/schema-uncinetto-coniglietto-pasquale-in-pdf.webp?v=1",
       "icona": "🧶",
       "visibile": false,
       "tr": {
@@ -1153,7 +1155,7 @@
           "nome": "Crochet Easter Bunny Pattern PDF",
           "descrizione": "Crochet Easter Bunny Pattern PDF: to crochet an Easter bunny.",
           "descrizione_completa": "Crochet Easter Bunny Pattern PDF: to crochet an Easter bunny.\n\nDigital file: nothing physical is shipped.",
-          "immagine": ""
+          "immagine": "assets/images/prodotti/schema-uncinetto-coniglietto-pasquale-in-pdf-en.webp?v=1"
         }
       }
     },
@@ -1165,7 +1167,7 @@
       "prezzo_centesimi": 199,
       "descrizione": "Schema uncinetto portachiavi rana in PDF: per realizzare un portachiavi a rana.",
       "descrizione_completa": "Schema uncinetto portachiavi rana in PDF: per realizzare un portachiavi a rana.\n\nFile digitale: non ricevi nulla di fisico.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/schema-uncinetto-portachiavi-rana-in-pdf.webp?v=1",
       "icona": "🧶",
       "visibile": false,
       "tr": {
@@ -1173,7 +1175,7 @@
           "nome": "Crochet Frog Keychain Pattern PDF",
           "descrizione": "Crochet Frog Keychain Pattern PDF: to crochet a frog keychain.",
           "descrizione_completa": "Crochet Frog Keychain Pattern PDF: to crochet a frog keychain.\n\nDigital file: nothing physical is shipped.",
-          "immagine": ""
+          "immagine": "assets/images/prodotti/schema-uncinetto-portachiavi-rana-in-pdf-en.webp?v=1"
         }
       }
     }
